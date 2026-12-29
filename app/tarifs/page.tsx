@@ -200,6 +200,13 @@ export default function TarifsPage() {
                 </div>
               ))}
             </div>
+            <p className="mt-8 text-center text-gray-600">
+              Véhicule de travail? Voyez{' '}
+              <Link href="/facture-lavage-auto" className="text-primary font-medium underline underline-offset-4">
+                ce que votre facture de lavage auto doit contenir
+              </Link>
+              .
+            </p>
           </div>
         </Container>
       </section>

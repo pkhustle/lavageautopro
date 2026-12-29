@@ -35,6 +35,12 @@ function generateSitemap(): void {
       priority: '0.8',
       changefreq: 'monthly'
     },
+    // Invoice guide
+    {
+      url: '/facture-lavage-auto',
+      priority: '0.6',
+      changefreq: 'yearly'
+    },
     // Legal pages
     {
       url: '/politique-de-confidentialite',
